@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="190" viewBox="0 0 760 190" role="img" aria-labelledby="t d">
+<title id="t">MRX Desktop — Linux desktop environment</title><desc id="d">Dark monochrome and red animated project card for MRX Desktop.</desc>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#e53935"/><stop offset="1" stop-color="#ff7770"/></linearGradient><pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#ffffff" stroke-opacity=".055"/></pattern></defs>
+<rect x="1" y="1" width="758" height="188" rx="18" fill="#111111" stroke="#383838" stroke-width="2"/><rect x="1" y="1" width="758" height="188" rx="18" fill="url(#p)"/>
+<rect x="24" y="24" width="5" height="142" rx="3" fill="url(#g)"/>
+<text x="54" y="82" fill="#ffffff" font-family="Arial,sans-serif" font-size="44" font-weight="700" letter-spacing="3">MRX DESKTOP</text>
+<text x="56" y="116" fill="#e6e6e6" font-family="Arial,sans-serif" font-size="18">A LINUX DESKTOP ENVIRONMENT</text>
+<text x="56" y="151" fill="#aaaaaa" font-family="monospace" font-size="13">RUST  /  WINDOW MANAGEMENT  /  NATIVE UI</text>
+<g transform="translate(620 42)" stroke="#e53935" fill="none" stroke-width="2"><rect x="0" y="0" width="88" height="70" rx="8"/><path d="M0 17h88M15 9h2m9 0h2m9 0h2"/><rect x="16" y="31" width="25" height="25" rx="3" opacity=".8"/><rect x="48" y="31" width="25" height="25" rx="3" opacity=".45"/><path d="M44 70v12m-20 0h40"/></g>
+<path d="M54 170H704" stroke="#333" stroke-width="2"/><path d="M54 170H230" stroke="#e53935" stroke-width="2" stroke-dasharray="12 8"><animate attributeName="stroke-dashoffset" values="0;-40" dur="2.5s" repeatCount="indefinite"/></path>
+</svg>
