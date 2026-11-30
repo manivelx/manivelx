@@ -1,6 +1,11 @@
 <!-- Profile README for github.com/manivelx -->
+
 <p align="center">
-  <img src="assets/header.svg" alt="Manivel R — Engineering, Security, AI" width="100%" />
+  <img src="assets/header.svg" alt="Manivel R — AI, Security and Systems" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=720&lines=Building+at+the+intersection+of+AI+%26+security;Exploring+Linux+systems+and+desktop+engineering;Learning+by+building%2C+breaking+%26+improving" alt="Animated introduction" />
 </p>
 
 <p align="center">
@@ -12,78 +17,69 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-AI%20%26%20ML-e53935?style=flat-square" alt="AI and ML" />
-  <img src="https://img.shields.io/badge/INTEREST-APPLICATION%20SECURITY-e53935?style=flat-square" alt="Application security" />
-  <img src="https://img.shields.io/badge/PLATFORM-LINUX-222222?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
+  <img src="https://img.shields.io/badge/AI%20%26%20ML-FOCUS-e53935?style=for-the-badge&labelColor=171717" alt="AI and ML" />
+  <img src="https://img.shields.io/badge/APPSEC-INTEREST-e53935?style=for-the-badge&labelColor=171717" alt="Application security" />
+  <img src="https://img.shields.io/badge/LINUX-DAILY%20DRIVER-ffffff?style=for-the-badge&logo=linux&logoColor=white&labelColor=171717" alt="Linux" />
 </p>
-
----
-
-## About
-
-I'm **Manivel R**, a B.E. Computer Science and Engineering student specialising in **Artificial Intelligence and Machine Learning** at the University College of Engineering, BIT Campus, Anna University, Tiruchirappalli.
-
-I enjoy building practical tools and exploring the overlap between **AI, application security, cybersecurity, and Linux desktop engineering**. My work ranges from security-focused prototypes and automation to low-level desktop integration.
-
-- 🎓 B.E. CSE (AI & ML) — graduating 2028
-- 🛡️ Interested in application security, ethical hacking, and defensive security tooling
-- 🤖 Exploring locally run AI/ML systems and AI-assisted workflows
-- 🐧 Linux enthusiast interested in desktop environments and system-level engineering
-- 🧪 Learning by building, testing, documenting, and iterating
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
-## Featured work
+## About me
+
+I'm **Manivel R**, a B.E. Computer Science and Engineering student specialising in **Artificial Intelligence and Machine Learning** at the University College of Engineering, BIT Campus, Anna University, Tiruchirappalli.
+
+My interests sit at the intersection of **application security, ethical hacking, AI-assisted defensive tooling, and Linux systems engineering**. I like understanding how things work under the hood, building practical tools, and validating ideas through hands-on experiments.
+
+- 🎓 B.E. CSE (AI & ML) · graduating 2028
+- 🔐 Application security, web security, ethical hacking and bug bounty practice
+- 🤖 AI/ML experimentation, local-first tools and intelligent automation
+- 🐧 Linux, Rust and desktop/system-level engineering
+- 🧪 CTF labs, security research and hands-on problem solving
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
+
+## What I'm building
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/manivelx/AdaptShield">AdaptShield</a></h3>
-      <p>Offline prompt-injection and multi-turn jailbreak detection research prototype. Its current baseline uses TF-IDF and logistic regression with a small synthetic dataset; it is experimental and not production-validated.</p>
-      <p><sub>Python · Machine Learning · Application Security</sub></p>
+      <a href="https://github.com/manivelx/zero">
+        <img src="assets/zero-card.svg" alt="ZERO — local-first voice assistant" width="100%" />
+      </a>
+      <p><b><a href="https://github.com/manivelx/zero">ZERO</a></b></p>
+      <p>A local-first, modular voice assistant focused on direct voice-command recognition and a privacy-conscious architecture. The current milestone is validating the AMD XDNA NPU inference path before expanding capabilities.</p>
+      <sub>Rust · Voice interfaces · Local AI · Linux</sub>
+      <p><sub><b>Status:</b> Early development / feasibility work</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/manivelx/cyberrecon-agent">CyberRecon Agent</a></h3>
-      <p>Rule-based Nmap reconnaissance for private IPv4 targets, with validated XML input, audit logs, Markdown reporting, demo mode, and local MCP tools.</p>
-      <p><sub>Python · Nmap · MCP · Security Automation</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/manivelx/SecureLearnAgent">SecureLearn Agent</a></h3>
-      <p>CLI cybersecurity learning assistant with curriculum, CTF hints, quizzes, personalization wrappers, demo responses, optional Gemini integration, and local MCP tools.</p>
-      <p><sub>Python · Gemini · MCP · Cybersecurity Education</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/manivelx/Quantum-VRP">Quantum-VRP / FluxRoute</a></h3>
-      <p>Smart India Hackathon team prototype exploring published optimization approaches for a capacitated vehicle-routing problem.</p>
-      <p><sub>Python · Optimization · Operations Research</sub></p>
+      <a href="https://github.com/manivelx/MRX-Desktop">
+        <img src="assets/mrx-card.svg" alt="MRX Desktop — Linux desktop environment" width="100%" />
+      </a>
+      <p><b><a href="https://github.com/manivelx/MRX-Desktop">MRX Desktop</a></b></p>
+      <p>A Rust-based Linux desktop environment project exploring window-management architecture, desktop-shell components, and native system integration.</p>
+      <sub>Rust · Linux · Desktop architecture · Qt / QML exploration</sub>
+      <p><sub><b>Status:</b> In development</sub></p>
     </td>
   </tr>
 </table>
 
-<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
+### Security engineering
 
-## Systems & desktop engineering
-
-### <a href="https://github.com/manivelx/MRX-Desktop">MRX Desktop</a>
-A Rust-based desktop environment project exploring desktop-shell architecture, window management, and native Linux integration.
-
-### <a href="https://github.com/manivelx/ryoku-x11-bridge">Ryoku X11 Bridge</a>
-An experimental integration project investigating how selected desktop-shell components and workflows can be brought into X11 environments.
-
-### <a href="https://github.com/manivelx/cachyos-bspwm-dotfiles">CachyOS BSPWM Dotfiles</a>
-My personal CachyOS and BSPWM configuration, focused on a cohesive X11 desktop workflow.
+A collection of focused experiments in application security, reconnaissance automation, and cybersecurity learning — including **<a href="https://github.com/manivelx/AdaptShield">AdaptShield</a>**, **<a href="https://github.com/manivelx/cyberrecon-agent">CyberRecon Agent</a>**, and **<a href="https://github.com/manivelx/SecureLearnAgent">SecureLearn Agent</a>**. These are prototypes and learning projects, not presented as production security products.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
-## Tech toolbox
+## Toolbox
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=python,c,java,rust,linux,bash,git,github,vscode,neovim,html,css&theme=dark" alt="Technologies and tools" />
 </p>
 
-**Areas I'm working with:** Python, machine learning fundamentals, Linux, Bash, Git, network reconnaissance, web application security, and desktop customization.
+<p align="center">
+  <img src="https://img.shields.io/badge/SECURITY-Web%20App%20Testing-e53935?style=flat-square&labelColor=171717" alt="Web application security" />
+  <img src="https://img.shields.io/badge/AI-Machine%20Learning-e53935?style=flat-square&labelColor=171717" alt="Machine learning" />
+  <img src="https://img.shields.io/badge/SYSTEMS-Linux%20%26%20Rust-e53935?style=flat-square&labelColor=171717" alt="Linux and Rust" />
+</p>
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
@@ -108,5 +104,9 @@ My personal CachyOS and BSPWM configuration, focused on a cohesive X11 desktop w
 </p>
 
 <p align="center">
-  <sub>Thanks for stopping by. I'm always learning, experimenting, and building.</sub>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=manivelx&bg_color=00000000&color=9f9f9f&line=e53935&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" width="100%" />
+</p>
+
+<p align="center">
+  <sub>Thanks for visiting — still learning, still experimenting, always building.</sub>
 </p>
