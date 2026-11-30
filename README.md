@@ -1,7 +1,7 @@
 <!-- Profile README for github.com/manivelx -->
 
 <p align="center">
-  <img src="assets/header.gif" alt="Manivel R — Manivel X identity" width="100%" />
+  <img src="assets/header.svg" alt="Manivel R — Manivel X identity" width="100%" />
 </p>
 
 <p align="center">
