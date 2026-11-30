@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="250" viewBox="0 0 1100 250" role="img" aria-labelledby="t d">
+<title id="t">AdaptShield — AI application security</title><desc id="d">Main project banner in black, white and red.</desc>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090a0d"/><stop offset="1" stop-color="#202126"/></linearGradient><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern><linearGradient id="r"><stop stop-color="#ff7770"/><stop offset="1" stop-color="#e53935"/></linearGradient></defs>
+<rect x="1" y="1" width="1098" height="248" rx="20" fill="url(#b)" stroke="#45464c" stroke-width="2"/><rect width="1100" height="250" rx="20" fill="url(#g)"/><rect width="12" height="250" rx="5" fill="url(#r)"/>
+<text x="58" y="55" fill="#ff514b" font-family="monospace" font-size="15" font-weight="bold" letter-spacing="5">FLAGSHIP PROJECT  /  AI APPLICATION SECURITY</text>
+<text x="56" y="125" fill="#fff" font-family="Arial,sans-serif" font-size="58" font-weight="bold">ADAPTSHIELD</text>
+<text x="60" y="165" fill="#d6d6da" font-family="Arial,sans-serif" font-size="21">Offline detection research for prompt injection &amp; multi-turn jailbreaks</text>
+<text x="60" y="210" fill="#a9a9b0" font-family="monospace" font-size="14" letter-spacing="2">PYTHON  ·  MACHINE LEARNING  ·  NLP  ·  SECURITY</text>
+<g transform="translate(925 122)" fill="none" stroke="#e53935" stroke-width="7" stroke-linejoin="round"><path d="M0 -74L68 -48V8Q68 58 0 82Q-68 58 -68 8V-48Z"/><path d="M-34 0L-8 26L39 -28" stroke="#fff" stroke-width="9" stroke-linecap="round"/></g>
+</svg>
