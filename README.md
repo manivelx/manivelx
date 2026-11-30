@@ -9,8 +9,6 @@
   <a href="https://www.linkedin.com/in/mr-manivel-r">LINKEDIN</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/manivelx">GITHUB</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.youtube.com/@ZeroDayZero">YOUTUBE</a>
 </p>
 
 <p align="center">
