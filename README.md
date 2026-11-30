@@ -1,11 +1,11 @@
 <!-- Profile README for github.com/manivelx -->
 
 <p align="center">
-  <img src="assets/header.svg" alt="Manivel R — AI, Security and Systems" width="100%" />
+  <img src="assets/header.svg" alt="Manivel R — Manivel X identity" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=720&lines=Building+at+the+intersection+of+AI+%26+security;Exploring+Linux+systems+and+desktop+engineering;Learning+by+building%2C+breaking+%26+improving" alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=720&lines=Building+at+the+intersection+of+AI+%26+security;Developing+AdaptShield+for+AI+application+security;Exploring+Linux+systems+and+desktop+engineering" alt="Animated introduction" />
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/AI%20%26%20ML-FOCUS-e53935?style=for-the-badge&labelColor=171717" alt="AI and ML" />
-  <img src="https://img.shields.io/badge/APPSEC-INTEREST-e53935?style=for-the-badge&labelColor=171717" alt="Application security" />
+  <img src="https://img.shields.io/badge/APPSEC-FOCUS-e53935?style=for-the-badge&labelColor=171717" alt="Application security" />
   <img src="https://img.shields.io/badge/LINUX-DAILY%20DRIVER-ffffff?style=for-the-badge&logo=linux&logoColor=white&labelColor=171717" alt="Linux" />
 </p>
 
@@ -28,7 +28,7 @@
 
 I'm **Manivel R**, a B.E. Computer Science and Engineering student specialising in **Artificial Intelligence and Machine Learning** at the University College of Engineering, BIT Campus, Anna University, Tiruchirappalli.
 
-My interests sit at the intersection of **application security, ethical hacking, AI-assisted defensive tooling, and Linux systems engineering**. I like understanding how things work under the hood, building practical tools, and validating ideas through hands-on experiments.
+My interests sit at the intersection of **application security, ethical hacking, AI-assisted defensive tooling, and Linux systems engineering**. My current main project is **AdaptShield**, where I'm exploring detection of prompt-injection and multi-turn jailbreak attempts.
 
 - 🎓 B.E. CSE (AI & ML) · graduating 2028
 - 🔐 Application security, web security, ethical hacking and bug bounty practice
@@ -38,34 +38,42 @@ My interests sit at the intersection of **application security, ethical hacking,
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
-## What I'm building
+## Main project
+
+<a href="https://github.com/manivelx/AdaptShield">
+  <img src="assets/adaptshield-card.svg" alt="AdaptShield — AI application security research" width="100%" />
+</a>
+
+### <a href="https://github.com/manivelx/AdaptShield">AdaptShield</a>
+
+My primary active project: an offline research prototype for detecting **prompt injection and multi-turn jailbreak attempts**. The current baseline uses TF-IDF features and logistic regression with a small synthetic dataset. I'm developing it iteratively, with a focus on understanding detection quality, improving evaluation, and building a practical local-first security tool.
+
+<sub>Python · Machine Learning · NLP · AI Application Security</sub>
+
+<p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
+
+## Other projects in development
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/manivelx/zero">
-        <img src="assets/zero-card.svg" alt="ZERO — local-first voice assistant" width="100%" />
-      </a>
-      <p><b><a href="https://github.com/manivelx/zero">ZERO</a></b></p>
-      <p>A local-first, modular voice assistant focused on direct voice-command recognition and a privacy-conscious architecture. The current milestone is validating the AMD XDNA NPU inference path before expanding capabilities.</p>
-      <sub>Rust · Voice interfaces · Local AI · Linux</sub>
-      <p><sub><b>Status:</b> Early development / feasibility work</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/manivelx/MRX-Desktop">
-        <img src="assets/mrx-card.svg" alt="MRX Desktop — Linux desktop environment" width="100%" />
-      </a>
-      <p><b><a href="https://github.com/manivelx/MRX-Desktop">MRX Desktop</a></b></p>
-      <p>A Rust-based Linux desktop environment project exploring window-management architecture, desktop-shell components, and native system integration.</p>
-      <sub>Rust · Linux · Desktop architecture · Qt / QML exploration</sub>
-      <p><sub><b>Status:</b> In development</sub></p>
-    </td>
-  </tr>
+ <tr>
+  <td width="50%" valign="top">
+   <a href="https://github.com/manivelx/zero"><img src="assets/zero-card.svg" alt="ZERO — local-first voice assistant" width="100%" /></a>
+   <p><b><a href="https://github.com/manivelx/zero">ZERO</a></b></p>
+   <p>A local-first modular voice assistant focused on direct voice-command recognition and a privacy-conscious architecture. Its current milestone is validating the AMD XDNA NPU inference path.</p>
+   <sub>Rust · Voice interfaces · Local AI · Linux</sub>
+  </td>
+  <td width="50%" valign="top">
+   <a href="https://github.com/manivelx/MRX-Desktop"><img src="assets/mrx-card.svg" alt="MRX Desktop — Linux desktop environment" width="100%" /></a>
+   <p><b><a href="https://github.com/manivelx/MRX-Desktop">MRX Desktop</a></b></p>
+   <p>A Rust-based Linux desktop environment project exploring window-management architecture, desktop-shell components, and native system integration.</p>
+   <sub>Rust · Linux · Desktop architecture · Qt / QML exploration</sub>
+  </td>
+ </tr>
 </table>
 
-### Security engineering
+### Security experiments
 
-A collection of focused experiments in application security, reconnaissance automation, and cybersecurity learning — including **<a href="https://github.com/manivelx/AdaptShield">AdaptShield</a>**, **<a href="https://github.com/manivelx/cyberrecon-agent">CyberRecon Agent</a>**, and **<a href="https://github.com/manivelx/SecureLearnAgent">SecureLearn Agent</a>**. These are prototypes and learning projects, not presented as production security products.
+Alongside AdaptShield, I maintain smaller learning and experimentation repositories such as [CyberRecon Agent](https://github.com/manivelx/cyberrecon-agent) and [SecureLearn Agent](https://github.com/manivelx/SecureLearnAgent), focused on reconnaissance automation and cybersecurity learning.
 
 <p align="center"><img src="assets/divider.svg" alt="" width="100%" /></p>
 
@@ -107,6 +115,4 @@ A collection of focused experiments in application security, reconnaissance auto
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=manivelx&bg_color=00000000&color=9f9f9f&line=e53935&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" width="100%" />
 </p>
 
-<p align="center">
-  <sub>Thanks for visiting — still learning, still experimenting, always building.</sub>
-</p>
+<p align="center"><sub>Thanks for visiting — still learning, still experimenting, always building.</sub></p>
