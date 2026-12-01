@@ -17,22 +17,12 @@
  <rect x="72" y="242" width="142" height="4" rx="2" fill="url(#red)"/>
  <text x="72" y="281" fill="#b8b8bf" font-family="monospace" font-size="14" letter-spacing="3">AI  ·  APPLICATION SECURITY  ·  LINUX</text>
  <text x="72" y="324" fill="#777982" font-family="monospace" font-size="11" letter-spacing="2">TRICHY, INDIA  /  CSE (AI &amp; ML)</text>
- <g transform="translate(1000 174)">
-  <circle r="132" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="2"/>
-  <circle r="118" fill="none" stroke="#e53935" stroke-opacity=".28" stroke-width="2"/>
-  <circle r="103" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1" stroke-dasharray="2 8"/>
-  <circle r="132" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="145 520" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/></circle>
-  <circle r="118" fill="none" stroke="url(#red)" stroke-width="5" stroke-dasharray="78 665" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="8s" repeatCount="indefinite"/></circle>
-  <g transform="scale(.34)" filter="url(#glow)">
-   <!-- Geometric trace of the supplied profile-avatar monogram -->
-   <!-- Upper-left descending arm -->
-   <path d="M-160 -146 L-112 -108 L8 11 L-24 43 L-160 -76 Z" fill="#f5f5f7"/>
-   <!-- Lower-left upright leg -->
-   <path d="M-160 -76 L-112 -37 L-112 76 L-160 118 Z" fill="#f5f5f7"/>
-   <!-- Right upright and inward lower arm -->
-   <path d="M160 -82 L160 145 L112 107 L112 22 L33 97 L-24 97 L112 -40 Z" fill="#f5f5f7"/>
-   <!-- Original signature slash, laid over the M -->
-   <path d="M-142 173 L185 -151 L202 -166 L181 -119 L-125 188 Z" fill="#ed2929"/>
+ <g transform="translate(1000 174) scale(.42) translate(-181.5 -169)" filter="url(#glow)">
+   <!-- Exact vector trace from the supplied 1254px profile avatar artwork -->
+   <path d="M 11 25 L 11 87 L 143 211 L 147 209 L 174 180 L 75 87 Z" fill="#f5f5f7"/>
+   <path d="M 11 109 L 11 287 L 56 242 L 56 152 Z" fill="#f5f5f7"/>
+   <path d="M 324 87 L 145 266 L 205 266 L 278 194 L 279 195 L 279 269 L 324 314 Z" fill="#f5f5f7"/>
+   <path d="M 352 24 L 175 179 L 63 309 L 236 158 Z" fill="#ed2929"/>
   </g>
   <circle cx="0" cy="-132" r="5" fill="#ff514b" filter="url(#glow)"><animateMotion dur="8s" repeatCount="indefinite" path="M0 0 A132 132 0 1 1 -0.1 0"/></circle>
   <path d="M0 0L0 -112A112 112 0 0 1 78 -80Z" fill="#e53935" opacity=".12"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/></path>
