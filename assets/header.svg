@@ -43,9 +43,6 @@
       <path d="M0 0 L0 -112 A112 112 0 0 1 78 -80 Z" fill="#e53935" opacity="0.16">
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/>
       </path>
-      <path d="M0 0 L0 -112" stroke="#ff514b" stroke-width="1.5" opacity="0.7">
-        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/>
-      </path>
       <circle cx="0" cy="-112" r="3" fill="#ff514b">
         <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/>
       </circle>
@@ -58,7 +55,7 @@
       <!-- Right white M section, with the characteristic inward notch -->
       <path d="M781 472 L781 701 L735 655 L735 579 L660 653 L599 653 L735 508 Z" fill="#f5f5f7"/>
       <!-- Red slash is an independent narrow diagonal, with visible black clearance on both sides -->
-      <path d="M482 770 L797 414 L824 392 L807 425 L500 758 Z" fill="#ed2929"/>
+      <path d="M478 748 L785 414 L819 388 L798 432 L503 742 Z" fill="#ed2929"/>
     </g>
   </g>
 </g>
