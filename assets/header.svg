@@ -34,10 +34,22 @@
     <circle r="132" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
     <circle r="118" fill="none" stroke="#e53935" stroke-opacity="0.28" stroke-width="2"/>
     <circle r="103" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="2 8"/>
-    <circle r="132" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="185 645" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="10s" repeatCount="indefinite"/></circle>
-    <circle r="118" fill="none" stroke="url(#accent)" stroke-width="5" stroke-dasharray="92 650" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="6s" repeatCount="indefinite"/></circle>
+    <circle r="132" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="145 520" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/></circle>
+    <circle r="118" fill="none" stroke="url(#accent)" stroke-width="5" stroke-dasharray="78 665" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="8s" repeatCount="indefinite"/></circle>
 
     <circle cx="0" cy="-132" r="5" fill="#ff514b"><animateMotion dur="8s" repeatCount="indefinite" path="M0 0 A132 132 0 1 1 -0.1 0"/></circle>
+    <!-- Radar sweep with a rotating sector, scan line and bright leading edge -->
+    <g>
+      <path d="M0 0 L0 -112 A112 112 0 0 1 78 -80 Z" fill="#e53935" opacity="0.16">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/>
+      </path>
+      <path d="M0 0 L0 -112" stroke="#ff514b" stroke-width="1.5" opacity="0.7">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/>
+      </path>
+      <circle cx="0" cy="-112" r="3" fill="#ff514b">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/>
+      </circle>
+    </g>
     <g transform="translate(-214.2 -187) scale(0.34)">
       <!-- Three distinct logo elements traced from the original avatar: white / red / white -->
       <!-- Left white M section: upper diagonal and lower upright remain separate -->
@@ -46,7 +58,7 @@
       <!-- Right white M section, with the characteristic inward notch -->
       <path d="M781 472 L781 701 L735 655 L735 579 L660 653 L599 653 L735 508 Z" fill="#f5f5f7"/>
       <!-- Red slash is an independent narrow diagonal, with visible black clearance on both sides -->
-      <path d="M823 393 L809 401 L487 770 L484 751 L795 410 Z" fill="#ed2929"/>
+      <path d="M482 770 L797 414 L824 392 L807 425 L500 758 Z" fill="#ed2929"/>
     </g>
   </g>
 </g>
