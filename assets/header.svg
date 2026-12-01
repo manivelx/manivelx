@@ -23,7 +23,7 @@
   <circle r="103" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1" stroke-dasharray="2 8"/>
   <circle r="132" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="145 520" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/></circle>
   <circle r="118" fill="none" stroke="url(#red)" stroke-width="5" stroke-dasharray="78 665" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="8s" repeatCount="indefinite"/></circle>
-  <g transform="scale(.34) translate(-255 -205)" filter="url(#glow)">
+  <g transform="scale(.34) translate(-630 -550)" filter="url(#glow)">
    <!-- Vector trace follows the white and red silhouette in the supplied original profile artwork -->
    <path d="M468 413 L617 554 L580 584 L468 470 Z" fill="#f5f5f7"/>
    <path d="M468 470 L509 508 L509 611 L468 652 Z" fill="#f5f5f7"/>
