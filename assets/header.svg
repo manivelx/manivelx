@@ -34,17 +34,19 @@
     <circle r="132" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
     <circle r="118" fill="none" stroke="#e53935" stroke-opacity="0.28" stroke-width="2"/>
     <circle r="103" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="2 8"/>
-    <circle r="132" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="145 520" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="12s" repeatCount="indefinite"/></circle>
-    <circle r="118" fill="none" stroke="url(#accent)" stroke-width="5" stroke-dasharray="78 665" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="8s" repeatCount="indefinite"/></circle>
+    <circle r="132" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="185 645" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="10s" repeatCount="indefinite"/></circle>
+    <circle r="118" fill="none" stroke="url(#accent)" stroke-width="5" stroke-dasharray="92 650" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="6s" repeatCount="indefinite"/></circle>
 
     <circle cx="0" cy="-132" r="5" fill="#ff514b"><animateMotion dur="8s" repeatCount="indefinite" path="M0 0 A132 132 0 1 1 -0.1 0"/></circle>
     <g transform="translate(-214.2 -187) scale(0.34)">
-      <!-- White monogram pieces traced from the original profile avatar -->
-      <path d="M468 413 L617 554 L580 584 L468 470 Z" fill="#f5f5f7"/>
-      <path d="M468 470 L509 508 L509 611 L468 652 Z" fill="#f5f5f7"/>
-      <path d="M713 469 L713 679 L672 638 L672 568 L604 634 L549 634 L672 508 Z" fill="#f5f5f7"/>
-      <!-- Original red diagonal slash, kept separate from the white pieces -->
-      <path d="M791 395 L614 550 L485 701 L658 550 Z" fill="#ed2929"/>
+      <!-- Three distinct logo elements traced from the original avatar: white / red / white -->
+      <!-- Left white M section: upper diagonal and lower upright remain separate -->
+      <path d="M466 411 L630 567 L599 597 L466 473 Z" fill="#f5f5f7"/>
+      <path d="M466 494 L512 537 L512 629 L466 673 Z" fill="#f5f5f7"/>
+      <!-- Right white M section, with the characteristic inward notch -->
+      <path d="M781 472 L781 701 L735 655 L735 579 L660 653 L599 653 L735 508 Z" fill="#f5f5f7"/>
+      <!-- Red slash is an independent narrow diagonal, with visible black clearance on both sides -->
+      <path d="M823 393 L809 401 L487 770 L484 751 L795 410 Z" fill="#ed2929"/>
     </g>
   </g>
 </g>
