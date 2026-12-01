@@ -34,9 +34,10 @@
     <circle r="132" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
     <circle r="118" fill="none" stroke="#e53935" stroke-opacity="0.28" stroke-width="2"/>
     <circle r="103" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="2 8"/>
-    <circle r="132" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="145 520" stroke-linecap="round"/>
-    <circle r="118" fill="none" stroke="url(#accent)" stroke-width="5" stroke-dasharray="78 665" stroke-linecap="round"/>
+    <circle r="132" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="145 520" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="12s" repeatCount="indefinite"/></circle>
+    <circle r="118" fill="none" stroke="url(#accent)" stroke-width="5" stroke-dasharray="78 665" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="8s" repeatCount="indefinite"/></circle>
 
+    <circle cx="0" cy="-132" r="5" fill="#ff514b"><animateMotion dur="8s" repeatCount="indefinite" path="M0 0 A132 132 0 1 1 -0.1 0"/></circle>
     <g transform="translate(-214.2 -187) scale(0.34)">
       <!-- White monogram pieces traced from the original profile avatar -->
       <path d="M468 413 L617 554 L580 584 L468 470 Z" fill="#f5f5f7"/>
