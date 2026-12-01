@@ -24,9 +24,9 @@
   <circle r="132" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="145 520" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/></circle>
   <circle r="118" fill="none" stroke="url(#red)" stroke-width="5" stroke-dasharray="78 665" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="8s" repeatCount="indefinite"/></circle>
   <g transform="scale(.34)" filter="url(#glow)">
-   <!-- Extend the short upper-left-to-centre diagonal modestly; retain its width and the opposite folded corner -->
+   <!-- Restore the previous avatar-inspired M geometry -->
    <path d="M-162 -135 L-127 -100 L-127 80 L-162 110 Z" fill="#f5f5f7"/>
-   <path d="M-162 -135 L-127 -100 L5 27 L-30 62 Z" fill="#f5f5f7"/>
+   <path d="M-162 -135 L-127 -100 L-7 15 L-39 47 Z" fill="#f5f5f7"/>
    <path d="M163 -90 L163 135 L128 105 L128 0 L43 85 L-7 85 L128 -55 Z" fill="#f5f5f7"/>
    <!-- Keep the avatar's signature red slash unchanged -->
    <path d="M-137 115 L145 -135 L165 -145 L145 -110 L-120 140 Z" fill="#ed2929"/>
