@@ -24,15 +24,15 @@
   <circle r="132" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="145 520" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/></circle>
   <circle r="118" fill="none" stroke="url(#red)" stroke-width="5" stroke-dasharray="78 665" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="8s" repeatCount="indefinite"/></circle>
   <g transform="scale(.34)" filter="url(#glow)">
-   <!-- Geometric trace of the supplied profile-avatar monogram -->
-   <!-- Upper-left descending arm -->
-   <path d="M-160 -146 L-112 -108 L8 11 L-24 43 L-160 -76 Z" fill="#f5f5f7"/>
-   <!-- Lower-left upright leg -->
-   <path d="M-160 -76 L-112 -37 L-112 76 L-160 118 Z" fill="#f5f5f7"/>
-   <!-- Right upright and inward lower arm -->
-   <path d="M160 -82 L160 145 L112 107 L112 22 L33 97 L-24 97 L112 -40 Z" fill="#f5f5f7"/>
-   <!-- Original signature slash, laid over the M -->
-   <path d="M-142 173 L185 -151 L202 -166 L181 -119 L-125 188 Z" fill="#ed2929"/>
+   <!-- Profile-avatar M traced as separate white pieces with clear negative-space gaps -->
+   <!-- Upper-left diagonal arm: ends before the red slash -->
+   <path d="M-162 -145 L-127 -112 L8 20 L-25 53 Z" fill="#f5f5f7"/>
+   <!-- Lower-left upright: separated from the diagonal by a dark diagonal channel -->
+   <path d="M-162 -78 L-127 -45 L-127 76 L-162 112 Z" fill="#f5f5f7"/>
+   <!-- Right-hand M: separate from the upper-left arm and red slash -->
+   <path d="M-28 91 L28 91 L128 -8 L128 76 L163 112 L163 -112 L128 -78 L128 -27 Z" fill="#f5f5f7"/>
+   <!-- Red slash is its own narrow shape, with visible black clearance from white pieces -->
+   <path d="M-145 174 L176 -145 L192 -160 L176 -125 L-128 190 Z" fill="#ed2929"/>
   </g>
   <circle cx="0" cy="-132" r="5" fill="#ff514b" filter="url(#glow)"><animateMotion dur="8s" repeatCount="indefinite" path="M0 0 A132 132 0 1 1 -0.1 0"/></circle>
   <path d="M0 0L0 -112A112 112 0 0 1 78 -80Z" fill="#e53935" opacity=".12"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="6s" repeatCount="indefinite"/></path>
