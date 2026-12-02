@@ -7,13 +7,12 @@
 <text x="56" y="111" fill="#e6e6e6" font-family="Arial,sans-serif" font-size="17">Controlled Active Directory attack simulation and telemetry</text>
 <text x="56" y="145" fill="#aaa" font-family="monospace" font-size="12">DETECTION ENGINEERING  /  WINDOWS EVENTS  /  MITRE ATT&amp;CK</text>
 <text x="56" y="171" fill="#ff7770" font-family="monospace" font-size="10" letter-spacing="2">PLANNING · NOT IMPLEMENTED</text>
-<g transform="translate(680 83)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M0 -47L39 -25V17L0 40L-39 17V-25Z" stroke="#e53935" stroke-width="2.5" opacity=".85"/>
-  <path d="M0 -28V-8M-24 8H-8M8 8H24M0 8V29" stroke="#ff7770" stroke-width="3"/>
-  <circle cx="0" cy="-31" r="8" fill="#171717" stroke="#fff" stroke-width="2.5"/>
-  <circle cx="-27" cy="10" r="8" fill="#171717" stroke="#e53935" stroke-width="2.5"/>
-  <circle cx="27" cy="10" r="8" fill="#171717" stroke="#e53935" stroke-width="2.5"/>
-  <circle cx="0" cy="33" r="8" fill="#e53935" stroke="#fff" stroke-width="1.5"/>
-  <path d="M-42 -45H42" stroke="#fff" stroke-opacity=".35" stroke-width="1.5"/>
- </g>
+<g transform="translate(680 95)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M0 -48L42 -24V20L0 44L-42 20V-24Z" stroke="#e53935" stroke-width="3"/>
+  <path d="M0 -30V-10M-25 9H-9M9 9H25M0 9V29" stroke="#ff7770" stroke-width="3.5"/>
+  <circle cx="0" cy="-34" r="9" fill="#171717" stroke="#fff" stroke-width="2.5"/>
+  <circle cx="-29" cy="10" r="9" fill="#171717" stroke="#e53935" stroke-width="2.5"/>
+  <circle cx="29" cy="10" r="9" fill="#171717" stroke="#e53935" stroke-width="2.5"/>
+  <circle cx="0" cy="35" r="9" fill="#e53935" stroke="#fff" stroke-width="1.5"/>
+</g>
 </svg>
