@@ -43,10 +43,6 @@
   <circle cx="0" cy="12" r="7" fill="#fff" stroke="none"/>
   <path d="M0 18V29" stroke="#fff" stroke-width="5"/>
 
-  <!-- Adaptive signal: a subtle red input being filtered at the shield -->
-  <path d="M-112 -91L-76 -55" stroke="#ff7770" stroke-width="6"/>
-  <path d="M-112 -70V-91H-91" stroke="#ff7770" stroke-width="6"/>
-  <path d="M-74 -54L-61 -41" stroke="#fff" stroke-width="4"/>
-  <circle cx="-61" cy="-41" r="4" fill="#fff" stroke="none"/>
+  <!-- No directional arrow: keep the circuit-and-shield mark clean and balanced. -->
 </g>
 </svg>
