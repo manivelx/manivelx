@@ -7,10 +7,25 @@
 <text x="60" y="165" fill="#d6d6da" font-family="Arial,sans-serif" font-size="21">Offline detection research for prompt injection &amp; multi-turn jailbreaks</text>
 <text x="60" y="210" fill="#a9a9b0" font-family="monospace" font-size="14" letter-spacing="2">PYTHON  ·  MACHINE LEARNING  ·  NLP  ·  SECURITY</text>
 <g transform="translate(925 122)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M0 -78L70 -51V9Q70 60 0 84Q-70 60 -70 9V-51Z" stroke="#e53935" stroke-width="7"/>
-  <path d="M0 -55L48 -36V8Q48 44 0 62Q-48 44 -48 8V-36Z" stroke="#ff7770" stroke-width="2" opacity=".65"/>
-  <path d="M-31 -4H-10L2 10L30 -22" stroke="#fff" stroke-width="8"/>
-  <circle cx="-31" cy="-4" r="6" fill="#e53935" stroke="none"/><circle cx="-10" cy="-4" r="5" fill="#ff7770" stroke="none"/><circle cx="2" cy="10" r="5" fill="#fff" stroke="none"/>
-  <path d="M-31 26H-8L9 43H30" stroke="#e53935" stroke-width="3" opacity=".9"/>
- </g>
+  <!-- Adaptive shield silhouette: split red/white edges -->
+  <path d="M0 -88L78 -57V8Q78 65 0 91Q-78 65 -78 8V-57Z"
+        stroke="#e53935" stroke-width="7"/>
+  <path d="M0 -72L62 -47V8Q62 54 0 76"
+        stroke="#ff7770" stroke-width="2.5" opacity=".8"/>
+  <path d="M0 -72L-62 -47V8Q-62 54 0 76"
+        stroke="#fff" stroke-width="2.5" opacity=".72"/>
+  <!-- Three untrusted inputs converge at a protected decision core -->
+  <path d="M-48 -30L-13 -3M0 -48V-8M48 -30L13 -3"
+        stroke="#ff7770" stroke-width="4"/>
+  <circle cx="-48" cy="-30" r="7" fill="#e53935" stroke="#ff7770" stroke-width="2"/>
+  <circle cx="0" cy="-48" r="7" fill="#fff" stroke="#e53935" stroke-width="2"/>
+  <circle cx="48" cy="-30" r="7" fill="#e53935" stroke="#ff7770" stroke-width="2"/>
+  <!-- Custom A / adaptive gate monogram -->
+  <path d="M-34 40L0 -18L34 40" stroke="#fff" stroke-width="10"/>
+  <path d="M-20 18H20" stroke="#e53935" stroke-width="9"/>
+  <path d="M0 -18V-2" stroke="#e53935" stroke-width="5"/>
+  <!-- Base signal path -->
+  <path d="M-36 58H-12L0 47L12 58H36" stroke="#ff7770" stroke-width="3" opacity=".95"/>
+  <circle cx="0" cy="47" r="4" fill="#fff" stroke="none"/>
+</g>
 </svg>
