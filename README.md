@@ -41,7 +41,7 @@ My interests centre on **cybersecurity, penetration testing, vulnerability resea
 ## Cybersecurity projects
 
 <a href="https://github.com/manivelx/AdaptShield">
-  <img src="assets/adaptshield-card.svg" alt="AdaptShield — AI application security research" width="100%" />
+  <img src="https://raw.githubusercontent.com/manivelx/manivelx/f13594c169399a4fffed8454731d0274582ec3cf/assets/adaptshield-card.svg" alt="AdaptShield — AI application security research" width="100%" />
 </a>
 
 ### <a href="https://github.com/manivelx/AdaptShield">AdaptShield</a>
