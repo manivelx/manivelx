@@ -7,25 +7,32 @@
 <text x="60" y="165" fill="#d6d6da" font-family="Arial,sans-serif" font-size="21">Offline detection research for prompt injection &amp; multi-turn jailbreaks</text>
 <text x="60" y="210" fill="#a9a9b0" font-family="monospace" font-size="14" letter-spacing="2">PYTHON  ·  MACHINE LEARNING  ·  NLP  ·  SECURITY</text>
 <g transform="translate(925 122)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <!-- Adaptive shield silhouette: split red/white edges -->
-  <path d="M0 -88L78 -57V8Q78 65 0 91Q-78 65 -78 8V-57Z"
-        stroke="#e53935" stroke-width="7"/>
-  <path d="M0 -72L62 -47V8Q62 54 0 76"
-        stroke="#ff7770" stroke-width="2.5" opacity=".8"/>
-  <path d="M0 -72L-62 -47V8Q-62 54 0 76"
-        stroke="#fff" stroke-width="2.5" opacity=".72"/>
-  <!-- Three untrusted inputs converge at a protected decision core -->
-  <path d="M-48 -30L-13 -3M0 -48V-8M48 -30L13 -3"
-        stroke="#ff7770" stroke-width="4"/>
-  <circle cx="-48" cy="-30" r="7" fill="#e53935" stroke="#ff7770" stroke-width="2"/>
-  <circle cx="0" cy="-48" r="7" fill="#fff" stroke="#e53935" stroke-width="2"/>
-  <circle cx="48" cy="-30" r="7" fill="#e53935" stroke="#ff7770" stroke-width="2"/>
-  <!-- Custom A / adaptive gate monogram -->
-  <path d="M-34 40L0 -18L34 40" stroke="#fff" stroke-width="10"/>
-  <path d="M-20 18H20" stroke="#e53935" stroke-width="9"/>
-  <path d="M0 -18V-2" stroke="#e53935" stroke-width="5"/>
-  <!-- Base signal path -->
-  <path d="M-36 58H-12L0 47L12 58H36" stroke="#ff7770" stroke-width="3" opacity=".95"/>
-  <circle cx="0" cy="47" r="4" fill="#fff" stroke="none"/>
+  <!-- Shield: the protected asset at the centre -->
+  <path d="M0 -68L58 -45V5Q58 49 0 72Q-58 49 -58 5V-45Z"
+        fill="#111216" stroke="#f2f2f4" stroke-width="5"/>
+  <path d="M0 -68L58 -45V5Q58 49 0 72"
+        stroke="#e53935" stroke-width="5"/>
+  <path d="M-42 -39V5Q-42 39 0 59"
+        stroke="#777980" stroke-width="2" opacity=".65"/>
+
+  <!-- Attack: red strike approaching the shield -->
+  <path d="M-88 -82L-30 -25" stroke="#e53935" stroke-width="9"/>
+  <path d="M-48 -82L-88 -82L-88 -42" stroke="#e53935" stroke-width="8"/>
+  <path d="M-39 -34L-22 -17L-46 -20" fill="#e53935" stroke="#e53935" stroke-width="3"/>
+  <path d="M-20 -23L-9 -8L-24 1L-8 8" stroke="#ff7770" stroke-width="4"/>
+
+  <!-- Defend: white counter-vector redirects the strike away -->
+  <path d="M-8 -8L46 -62" stroke="#fff" stroke-width="8"/>
+  <path d="M17 -62H46V-33" stroke="#fff" stroke-width="7"/>
+  <path d="M-4 12L22 38" stroke="#e53935" stroke-width="4" opacity=".95"/>
+
+  <!-- Attack/defend cycle: opposing directional arcs -->
+  <path d="M-83 22A91 91 0 0 0 -4 91" stroke="#e53935" stroke-width="3.5"/>
+  <path d="M-17 83L-4 91L-14 103" stroke="#e53935" stroke-width="3.5"/>
+  <path d="M83 -22A91 91 0 0 0 4 -91" stroke="#fff" stroke-width="3.5" opacity=".9"/>
+  <path d="M17 -83L4 -91L14 -103" stroke="#fff" stroke-width="3.5" opacity=".9"/>
+
+  <!-- Impact point -->
+  <circle cx="-18" cy="-16" r="4.5" fill="#ff7770" stroke="none"/>
 </g>
 </svg>
