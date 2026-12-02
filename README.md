@@ -18,7 +18,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/AI%20%26%20ML-FOCUS-e53935?style=for-the-badge&labelColor=171717" alt="AI and ML" />
-  <img src="https://img.shields.io/badge/APPSEC-FOCUS-e53935?style=for-the-badge&labelColor=171717" alt="Application security" />
+  <img src="https://img.shields.io/badge/CYBERSECURITY-FOCUS-e53935?style=for-the-badge&labelColor=171717" alt="Application security" />
   <img src="https://img.shields.io/badge/LINUX-DAILY%20DRIVER-ffffff?style=for-the-badge&logo=linux&logoColor=white&labelColor=171717" alt="Linux" />
 </p>
 
