@@ -23,11 +23,11 @@
   <rect width="16" height="360" fill="url(#accent)"/>
   <rect x="850" width="350" height="360" fill="#e53935" opacity="0.055"/>
 
-  <text x="72" y="88" fill="#ff514b" font-family="monospace" font-size="16" font-weight="700" letter-spacing="5">ENGINEERING / SECURITY / AI</text>
+  <text x="72" y="88" fill="#ff514b" font-family="monospace" font-size="16" font-weight="700" letter-spacing="5">CYBERSECURITY / AI / SYSTEMS</text>
   <text x="68" y="166" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="800">MANIVEL R</text>
-  <text x="72" y="207" fill="#d6d6da" font-family="Arial, Helvetica, sans-serif" font-size="22">Building practical software at the intersection of AI and security.</text>
+  <text x="72" y="207" fill="#d6d6da" font-family="Arial, Helvetica, sans-serif" font-size="22">Building secure software and intelligent systems.</text>
   <rect x="72" y="242" width="142" height="4" rx="2" fill="url(#accent)"/>
-  <text x="72" y="281" fill="#b8b8bf" font-family="monospace" font-size="14" letter-spacing="3">AI · APPLICATION SECURITY · LINUX</text>
+  <text x="72" y="281" fill="#b8b8bf" font-family="monospace" font-size="14" letter-spacing="3">CYBERSECURITY · AI / ML · LINUX</text>
   <text x="72" y="324" fill="#777982" font-family="monospace" font-size="11" letter-spacing="2">TRICHY, INDIA / CSE (AI &amp; ML)</text>
 
   <g transform="translate(1000 174)">
