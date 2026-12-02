@@ -7,21 +7,46 @@
 <text x="60" y="165" fill="#d6d6da" font-family="Arial,sans-serif" font-size="21">Offline detection research for prompt injection &amp; multi-turn jailbreaks</text>
 <text x="60" y="210" fill="#a9a9b0" font-family="monospace" font-size="14" letter-spacing="2">PYTHON  ·  MACHINE LEARNING  ·  NLP  ·  SECURITY</text>
 <g transform="translate(925 125)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <!-- Protected asset: clean, symmetrical shield -->
-  <path d="M0 -68L59 -44V5Q59 49 0 73Q-59 49 -59 5V-44Z"
-        fill="#111216" stroke="#f2f2f4" stroke-width="5"/>
-  <path d="M0 -68L59 -44V5Q59 49 0 73"
-        stroke="#e53935" stroke-width="5"/>
+  <!-- Circuit branches: incoming signals around the protected application -->
+  <g stroke="#e53935" stroke-width="4">
+    <path d="M-59 -36H-88V-61H-105"/>
+    <path d="M-62 0H-96V18H-108"/>
+    <path d="M-49 48H-76V75"/>
+    <path d="M59 -36H88V-61H105"/>
+    <path d="M62 0H96V18H108"/>
+    <path d="M49 48H76V75"/>
+  </g>
+  <g fill="#111216" stroke="#ff7770" stroke-width="4">
+    <circle cx="-105" cy="-61" r="7"/>
+    <circle cx="-108" cy="18" r="7"/>
+    <circle cx="-76" cy="75" r="7"/>
+    <circle cx="105" cy="-61" r="7"/>
+    <circle cx="108" cy="18" r="7"/>
+    <circle cx="76" cy="75" r="7"/>
+  </g>
 
-  <!-- Attack vector: red arrow enters from upper-left -->
-  <path d="M-94 -76L-12 6" stroke="#e53935" stroke-width="8"/>
-  <path d="M-94 -42V-76H-60" stroke="#e53935" stroke-width="8"/>
+  <!-- Main shield: white core with red protective edge -->
+  <path d="M0 -91L70 -62V5Q70 62 0 91Q-70 62 -70 5V-62Z"
+        fill="#111216" stroke="#f5f5f7" stroke-width="5"/>
+  <path d="M0 -91L70 -62V5Q70 62 0 91"
+        stroke="#e53935" stroke-width="6"/>
+  <path d="M-57 -53V5Q-57 52 0 76"
+        stroke="#777980" stroke-width="2.5" opacity=".75"/>
 
-  <!-- Defensive response: white arrow redirects from impact to upper-right -->
-  <path d="M-4 14L72 -62" stroke="#fff" stroke-width="8"/>
-  <path d="M39 -62H72V-29" stroke="#fff" stroke-width="8"/>
+  <!-- Lock: secured application / protected model -->
+  <path d="M-25 -13V-29A25 25 0 0 1 25 -29V-13"
+        stroke="#e53935" stroke-width="8"/>
+  <rect x="-39" y="-15" width="78" height="62" rx="10"
+        fill="#e53935" stroke="#ff7770" stroke-width="3"/>
+  <rect x="-30" y="-7" width="60" height="46" rx="6"
+        fill="#17181c" stroke="#fff" stroke-width="2"/>
+  <circle cx="0" cy="12" r="7" fill="#fff" stroke="none"/>
+  <path d="M0 18V29" stroke="#fff" stroke-width="5"/>
 
-  <!-- Single, clear impact / analysis point -->
-  <circle cx="-4" cy="14" r="7" fill="#ff7770" stroke="#111216" stroke-width="2"/>
+  <!-- Adaptive signal: a subtle red input being filtered at the shield -->
+  <path d="M-112 -91L-76 -55" stroke="#ff7770" stroke-width="6"/>
+  <path d="M-112 -70V-91H-91" stroke="#ff7770" stroke-width="6"/>
+  <path d="M-74 -54L-61 -41" stroke="#fff" stroke-width="4"/>
+  <circle cx="-61" cy="-41" r="4" fill="#fff" stroke="none"/>
 </g>
 </svg>
