@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="190" viewBox="0 0 760 190" role="img" aria-labelledby="t d">
+<title id="t">Linux Sentinel</title><desc id="d">A planned Rust-based Linux host monitoring and detection project card.</desc>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#e53935"/><stop offset="1" stop-color="#ff7770"/></linearGradient><pattern id="p" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-opacity=".055"/></pattern></defs>
+<rect x="1" y="1" width="758" height="188" rx="18" fill="#111" stroke="#383838" stroke-width="2"/><rect x="1" y="1" width="758" height="188" rx="18" fill="url(#p)"/>
+<rect x="24" y="24" width="5" height="142" rx="3" fill="url(#g)"/>
+<text x="54" y="78" fill="#fff" font-family="Arial,sans-serif" font-size="43" font-weight="700">LINUX SENTINEL</text>
+<text x="56" y="111" fill="#e6e6e6" font-family="Arial,sans-serif" font-size="17">Local host monitoring with explainable security alerts</text>
+<text x="56" y="145" fill="#aaa" font-family="monospace" font-size="12">RUST  /  JOURNALD  /  FILE INTEGRITY  /  LOCAL EVIDENCE</text>
+<text x="56" y="171" fill="#ff7770" font-family="monospace" font-size="10" letter-spacing="2">PLANNING · NOT IMPLEMENTED</text>
+<g transform="translate(680 85)" fill="none" stroke="#e53935" stroke-width="3"><path d="M0 -49L42 -33V2Q42 34 0 49Q-42 34 -42 2V-33Z"/><path d="M-20 0L-5 15L23 -17" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
