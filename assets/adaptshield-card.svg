@@ -2,25 +2,26 @@
 <title id="t">AdaptShield — AI application security</title><desc id="d">Main project banner in black, white and red.</desc>
 <defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#090a0d"/><stop offset="1" stop-color="#202126"/></linearGradient><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern><linearGradient id="r"><stop stop-color="#ff7770"/><stop offset="1" stop-color="#e53935"/></linearGradient></defs>
 <rect x="1" y="1" width="1098" height="248" rx="20" fill="url(#b)" stroke="#45464c" stroke-width="2"/><rect width="1100" height="250" rx="20" fill="url(#g)"/><rect width="12" height="250" rx="5" fill="url(#r)"/>
-<text x="58" y="55" fill="#ff514b" font-family="monospace" font-size="15" font-weight="bold" letter-spacing="5">FLAGSHIP PROJECT  /  AI APPLICATION SECURITY</text>
+<text x="58" y="55" fill="#ff514b" font-family="monospace" font-size="15" font-weight="bold" letter-spacing="5">AI APPLICATION SECURITY</text>
 <text x="56" y="125" fill="#fff" font-family="Arial,sans-serif" font-size="58" font-weight="bold">ADAPTSHIELD</text>
 <text x="60" y="165" fill="#d6d6da" font-family="Arial,sans-serif" font-size="21">Offline detection research for prompt injection &amp; multi-turn jailbreaks</text>
 <text x="60" y="210" fill="#a9a9b0" font-family="monospace" font-size="14" letter-spacing="2">PYTHON  ·  MACHINE LEARNING  ·  NLP  ·  SECURITY</text>
 <g transform="translate(925 125)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <!-- Balanced shield silhouette -->
-  <path d="M0 -67L57 -44V5Q57 48 0 70Q-57 48 -57 5V-44Z"
+  <!-- Protected asset: clean, symmetrical shield -->
+  <path d="M0 -68L59 -44V5Q59 49 0 73Q-59 49 -59 5V-44Z"
         fill="#111216" stroke="#f2f2f4" stroke-width="5"/>
-  <path d="M0 -67L57 -44V5Q57 48 0 70"
+  <path d="M0 -68L59 -44V5Q59 49 0 73"
         stroke="#e53935" stroke-width="5"/>
-  <!-- Red attack vector enters from upper-left -->
-  <path d="M-91 -82L-29 -20" stroke="#e53935" stroke-width="8"/>
-  <path d="M-91 -48V-82H-57" stroke="#e53935" stroke-width="8"/>
-  <path d="M-29 -20L-51 -24L-33 -42" fill="#e53935" stroke="#e53935" stroke-width="3"/>
-  <!-- White defensive vector redirects toward upper-right -->
-  <path d="M-5 8L57 -54" stroke="#fff" stroke-width="8"/>
-  <path d="M25 -54H57V-22" stroke="#fff" stroke-width="8"/>
-  <!-- Impact point at the shield boundary -->
-  <circle cx="-5" cy="8" r="5" fill="#ff7770" stroke="none"/>
-  <path d="M-23 31L-7 46L-21 59" stroke="#e53935" stroke-width="4"/>
+
+  <!-- Attack vector: red arrow enters from upper-left -->
+  <path d="M-94 -76L-12 6" stroke="#e53935" stroke-width="8"/>
+  <path d="M-94 -42V-76H-60" stroke="#e53935" stroke-width="8"/>
+
+  <!-- Defensive response: white arrow redirects from impact to upper-right -->
+  <path d="M-4 14L72 -62" stroke="#fff" stroke-width="8"/>
+  <path d="M39 -62H72V-29" stroke="#fff" stroke-width="8"/>
+
+  <!-- Single, clear impact / analysis point -->
+  <circle cx="-4" cy="14" r="7" fill="#ff7770" stroke="#111216" stroke-width="2"/>
 </g>
 </svg>
