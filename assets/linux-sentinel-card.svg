@@ -8,10 +8,10 @@
 <text x="56" y="145" fill="#aaa" font-family="monospace" font-size="12">RUST  /  JOURNALD  /  FILE INTEGRITY  /  LOCAL EVIDENCE</text>
 <text x="56" y="171" fill="#ff7770" font-family="monospace" font-size="10" letter-spacing="2">PLANNING · NOT IMPLEMENTED</text>
 <g transform="translate(680 95)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M0 -48L42 -32V3Q42 34 0 49Q-42 34 -42 3V-32Z" stroke="#e53935" stroke-width="3.5"/>
-  <path d="M-28 0Q0 -30 28 0Q0 30 -28 0Z" stroke="#fff" stroke-width="3.5"/>
-  <circle r="10" fill="#e53935" stroke="#ff7770" stroke-width="2"/>
-  <circle r="3.5" fill="#fff" stroke="none"/>
-  <path d="M-19 36H-7L0 28L8 36H19" stroke="#ff7770" stroke-width="2.5"/>
+  <path d="M0 -43L37 -29V2Q37 30 0 45Q-37 30 -37 2V-29Z"
+        stroke="#e53935" stroke-width="3.5"/>
+  <path d="M-23 0Q0 -23 23 0Q0 23 -23 0Z"
+        stroke="#fff" stroke-width="3.5"/>
+  <circle r="6" fill="#ff5b55" stroke="none"/>
 </g>
 </svg>
