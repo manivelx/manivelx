@@ -7,11 +7,12 @@
 <text x="56" y="116" fill="#e6e6e6" font-family="Arial,sans-serif" font-size="18">LOCAL-FIRST VOICE ASSISTANT</text>
 <text x="56" y="151" fill="#aaaaaa" font-family="monospace" font-size="13">DIRECT COMMANDS  /  PRIVATE BY DESIGN  /  LINUX</text>
 <g transform="translate(680 95)" fill="none" stroke-linecap="round" stroke-linejoin="round">
- <circle r="45" stroke="#e53935" stroke-width="1.8" opacity=".55"><animate attributeName="r" values="40;47;40" dur="4s" repeatCount="indefinite"/></circle>
- <path d="M-32 1Q-20 -27 -8 1T16 1T40 1" stroke="#e53935" stroke-width="3.5"/>
- <path d="M-26 17Q-14 6 -2 17T22 17" stroke="#ff7770" stroke-width="2.5" opacity=".9"/>
- <path d="M0 -32V-15M-9 -24H9" stroke="#fff" stroke-width="3"/>
- <circle r="5.5" fill="#fff" stroke="none"/>
+  <circle r="39" stroke="#e53935" stroke-width="2" opacity=".55">
+    <animate attributeName="r" values="35;42;35" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M-27 0H-20L-13 -15L-5 15L3 -10L10 8L17 -5L22 0H28"
+        stroke="#ff5b55" stroke-width="4"/>
+  <circle cx="0" cy="0" r="3.5" fill="#fff" stroke="none"/>
 </g>
 <rect x="54" y="169" width="650" height="2" fill="#333"/><rect x="54" y="169" width="120" height="2" fill="#e53935"><animate attributeName="width" values="70;250;70" dur="5s" repeatCount="indefinite"/></rect>
 </svg>
