@@ -28,10 +28,10 @@
 
 I'm **Manivel R**, a B.E. Computer Science and Engineering student specialising in **Artificial Intelligence and Machine Learning** at the University College of Engineering, BIT Campus, Anna University, Tiruchirappalli.
 
-My interests sit at the intersection of **application security, ethical hacking, AI-assisted defensive tooling, and Linux systems engineering**. My current main project is **AdaptShield**, where I'm exploring detection of prompt-injection and multi-turn jailbreak attempts.
+My interests sit across **cybersecurity, penetration testing, vulnerability research, AI-assisted security tooling, and Linux systems engineering**. I'm particularly interested in offensive security, while also building an understanding of defensive security and secure system design. My current main project is **AdaptShield**, where I'm exploring detection of prompt-injection and multi-turn jailbreak attempts.
 
 - 🎓 B.E. CSE (AI & ML) · graduating 2028
-- 🔐 Application security, web security, ethical hacking and bug bounty practice
+- 🔐 Cybersecurity, web and network penetration testing, vulnerability research and bug bounty practice
 - 🤖 AI/ML experimentation, local-first tools and intelligent automation
 - 🐧 Linux, Rust and desktop/system-level engineering
 - 🧪 CTF labs, security research and hands-on problem solving
@@ -84,7 +84,7 @@ Alongside AdaptShield, I maintain smaller learning and experimentation repositor
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/SECURITY-Web%20App%20Testing-e53935?style=flat-square&labelColor=171717" alt="Web application security" />
+  <img src="https://img.shields.io/badge/CYBERSECURITY-Pentesting%20%26%20Research-e53935?style=flat-square&labelColor=171717" alt="Cybersecurity, penetration testing and research" />
   <img src="https://img.shields.io/badge/AI-Machine%20Learning-e53935?style=flat-square&labelColor=171717" alt="Machine learning" />
   <img src="https://img.shields.io/badge/SYSTEMS-Linux%20%26%20Rust-e53935?style=flat-square&labelColor=171717" alt="Linux and Rust" />
 </p>
