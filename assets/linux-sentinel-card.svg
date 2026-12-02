@@ -7,5 +7,11 @@
 <text x="56" y="111" fill="#e6e6e6" font-family="Arial,sans-serif" font-size="17">Local host monitoring with explainable security alerts</text>
 <text x="56" y="145" fill="#aaa" font-family="monospace" font-size="12">RUST  /  JOURNALD  /  FILE INTEGRITY  /  LOCAL EVIDENCE</text>
 <text x="56" y="171" fill="#ff7770" font-family="monospace" font-size="10" letter-spacing="2">PLANNING · NOT IMPLEMENTED</text>
-<g transform="translate(680 85)" fill="none" stroke="#e53935" stroke-width="3"><path d="M0 -49L42 -33V2Q42 34 0 49Q-42 34 -42 2V-33Z"/><path d="M-20 0L-5 15L23 -17" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(680 85)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M0 -49L42 -33V2Q42 34 0 49Q-42 34 -42 2V-33Z" stroke="#e53935" stroke-width="3"/>
+  <path d="M-27 0Q0 -29 27 0Q0 29 -27 0Z" stroke="#fff" stroke-width="3"/>
+  <circle r="9" fill="#e53935" stroke="#ff7770" stroke-width="2"/>
+  <circle r="3" fill="#fff" stroke="none"/>
+  <path d="M-17 35H-5L2 28L10 35H18" stroke="#ff7770" stroke-width="2.5"/>
+ </g>
 </svg>
