@@ -6,7 +6,7 @@
 <text x="54" y="82" fill="#ffffff" font-family="Arial,sans-serif" font-size="44" font-weight="700" letter-spacing="3">MRX DESKTOP</text>
 <text x="56" y="116" fill="#e6e6e6" font-family="Arial,sans-serif" font-size="18">A LINUX DESKTOP ENVIRONMENT</text>
 <text x="56" y="151" fill="#aaaaaa" font-family="monospace" font-size="13">RUST  /  WINDOW MANAGEMENT  /  NATIVE UI</text>
-<g transform="translate(620 39)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(634 54)" fill="none" stroke-linecap="round" stroke-linejoin="round">
  <rect x="0" y="0" width="92" height="68" rx="8" stroke="#e53935" stroke-width="3"/>
  <path d="M0 17H92" stroke="#ff7770" stroke-width="2"/>
  <path d="M12 9H15M22 9H25M32 9H35" stroke="#fff" stroke-width="2.5"/>
@@ -15,6 +15,6 @@
  <rect x="49" y="45" width="31" height="10" rx="3" stroke="#ff7770" stroke-width="2"/>
  <path d="M46 68V81M28 81H64" stroke="#e53935" stroke-width="3"/>
  <path d="M18 41L25 47L35 35" stroke="#ff7770" stroke-width="2"/>
- </g>
+</g>
 <path d="M54 170H704" stroke="#333" stroke-width="2"/><path d="M54 170H230" stroke="#e53935" stroke-width="2" stroke-dasharray="12 8"><animate attributeName="stroke-dashoffset" values="0;-40" dur="2.5s" repeatCount="indefinite"/></path>
 </svg>
