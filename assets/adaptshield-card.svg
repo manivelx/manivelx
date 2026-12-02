@@ -6,33 +6,21 @@
 <text x="56" y="125" fill="#fff" font-family="Arial,sans-serif" font-size="58" font-weight="bold">ADAPTSHIELD</text>
 <text x="60" y="165" fill="#d6d6da" font-family="Arial,sans-serif" font-size="21">Offline detection research for prompt injection &amp; multi-turn jailbreaks</text>
 <text x="60" y="210" fill="#a9a9b0" font-family="monospace" font-size="14" letter-spacing="2">PYTHON  ·  MACHINE LEARNING  ·  NLP  ·  SECURITY</text>
-<g transform="translate(925 122)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-  <!-- Shield: the protected asset at the centre -->
-  <path d="M0 -68L58 -45V5Q58 49 0 72Q-58 49 -58 5V-45Z"
+<g transform="translate(925 125)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Balanced shield silhouette -->
+  <path d="M0 -67L57 -44V5Q57 48 0 70Q-57 48 -57 5V-44Z"
         fill="#111216" stroke="#f2f2f4" stroke-width="5"/>
-  <path d="M0 -68L58 -45V5Q58 49 0 72"
+  <path d="M0 -67L57 -44V5Q57 48 0 70"
         stroke="#e53935" stroke-width="5"/>
-  <path d="M-42 -39V5Q-42 39 0 59"
-        stroke="#777980" stroke-width="2" opacity=".65"/>
-
-  <!-- Attack: red strike approaching the shield -->
-  <path d="M-88 -82L-30 -25" stroke="#e53935" stroke-width="9"/>
-  <path d="M-48 -82L-88 -82L-88 -42" stroke="#e53935" stroke-width="8"/>
-  <path d="M-39 -34L-22 -17L-46 -20" fill="#e53935" stroke="#e53935" stroke-width="3"/>
-  <path d="M-20 -23L-9 -8L-24 1L-8 8" stroke="#ff7770" stroke-width="4"/>
-
-  <!-- Defend: white counter-vector redirects the strike away -->
-  <path d="M-8 -8L46 -62" stroke="#fff" stroke-width="8"/>
-  <path d="M17 -62H46V-33" stroke="#fff" stroke-width="7"/>
-  <path d="M-4 12L22 38" stroke="#e53935" stroke-width="4" opacity=".95"/>
-
-  <!-- Attack/defend cycle: opposing directional arcs -->
-  <path d="M-83 22A91 91 0 0 0 -4 91" stroke="#e53935" stroke-width="3.5"/>
-  <path d="M-17 83L-4 91L-14 103" stroke="#e53935" stroke-width="3.5"/>
-  <path d="M83 -22A91 91 0 0 0 4 -91" stroke="#fff" stroke-width="3.5" opacity=".9"/>
-  <path d="M17 -83L4 -91L14 -103" stroke="#fff" stroke-width="3.5" opacity=".9"/>
-
-  <!-- Impact point -->
-  <circle cx="-18" cy="-16" r="4.5" fill="#ff7770" stroke="none"/>
+  <!-- Red attack vector enters from upper-left -->
+  <path d="M-91 -82L-29 -20" stroke="#e53935" stroke-width="8"/>
+  <path d="M-91 -48V-82H-57" stroke="#e53935" stroke-width="8"/>
+  <path d="M-29 -20L-51 -24L-33 -42" fill="#e53935" stroke="#e53935" stroke-width="3"/>
+  <!-- White defensive vector redirects toward upper-right -->
+  <path d="M-5 8L57 -54" stroke="#fff" stroke-width="8"/>
+  <path d="M25 -54H57V-22" stroke="#fff" stroke-width="8"/>
+  <!-- Impact point at the shield boundary -->
+  <circle cx="-5" cy="8" r="5" fill="#ff7770" stroke="none"/>
+  <path d="M-23 31L-7 46L-21 59" stroke="#e53935" stroke-width="4"/>
 </g>
 </svg>
